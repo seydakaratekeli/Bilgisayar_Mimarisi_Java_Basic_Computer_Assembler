@@ -1,0 +1,4 @@
+Uygulamam sorunsuz bir şekilde çalışmaktadır. Program.txt dosyasını okuyarak her satırı
+ikili (binary) ve hexadecimal makine koduna dönüştürmekte ve ekrana hizalı biçimde yazdırmaktadır.
+Bellek adreslemeli komutlar, dolaylı adresleme (I biti), veri satırları ve hatalı giriş kontrolleri 
+eksiksiz olarak uygulanmıştır.
